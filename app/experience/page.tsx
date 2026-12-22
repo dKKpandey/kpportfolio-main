@@ -5,7 +5,7 @@ import { CAREER_ROLES, SITE, createPageMetadata } from '@/components/kp/data'
 export const metadata = createPageMetadata(
   '/experience',
   'Experience & Appointments | Dr. Kamal Pandey',
-  'Professional appointments and measured outcomes across Rivian, Samsung SDS America, Goodyear, LTI, Singtel Optus, HCL Technologies, and IBM.'
+  'Professional appointments and measured outcomes across Western Digital Corporation, Rivian, Samsung SDS America, Goodyear, LTI, Singtel Optus and HCL Technologies'
 )
 
 export default function ExperiencePage() {
