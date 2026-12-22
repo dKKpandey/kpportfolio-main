@@ -37,10 +37,10 @@ const jsonLd = {
   name: 'Dr. Kamal Pandey',
   honorificPrefix: 'Dr.',
   honorificSuffix: 'DBA, MCA',
-  jobTitle: 'Sr. Staff Applied AI Engineer — Enterprise Applied AI',
+  jobTitle: 'Senior Manager, Applied AI Engineering (Enterprise)',
   worksFor: {
     '@type': 'Organization',
-    name: 'Rivian Automotive Inc.',
+    name: 'Western Digital Corporation',
   },
   memberOf: [
     { '@type': 'Organization', name: 'IEEE', description: 'Senior Member' },
@@ -48,7 +48,7 @@ const jsonLd = {
     { '@type': 'Organization', name: 'AAAI', description: 'Member' },
   ],
   description:
-    'Artificial Intelligence 150 (AI150) by Constellation Research for 2025–2026 and 2026–2027. Senior Member IEEE and Member IET. Sr. Staff Applied AI Engineer for Enterprise Applied AI at Rivian. 69 Google Scholar citations, 70 ResearchGate citations, 19 indexed research works, 17+ years of global experience, and $125M+ in annual operational savings through Goodyear and Rivian digital workplace transformation.',
+    'Artificial Intelligence 150 (AI150) by Constellation Research for 2025–2026 and 2026–2027. Senior Member IEEE and Member IET. Senior Manager, Applied AI Engineering (Enterprise) at Western Digital. 69 Google Scholar citations, 70 ResearchGate citations, 19 indexed research works, 17+ years of global experience, and $125M+ in annual operational savings through Goodyear and Rivian digital workplace transformation.',
   url: SITE.domain,
   email: SITE.email,
    address: {
@@ -127,7 +127,7 @@ export const viewport: Viewport = {
 
 const ogTitle = 'Dr. Kamal Pandey | Engineering Applied AI for Enterprise Transformation'
 const ogDescription =
-  'Sr. Staff Applied AI Engineer — Enterprise Applied AI @ Rivian. Artificial Intelligence 150 (AI150) by Constellation Research. IEEE Senior Member and IET Member. 69 Google Scholar citations, 70 ResearchGate citations, 19 indexed research works, and 17+ years across four continents.'
+  'Senior Manager, Applied AI Engineering (Enterprise) @ Western Digital. Artificial Intelligence 150 (AI150) by Constellation Research. IEEE Senior Member and IET Member. 69 Google Scholar citations, 70 ResearchGate citations, 19 indexed research works, and 17+ years across four continents.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.domain),
@@ -137,6 +137,7 @@ export const metadata: Metadata = {
     'Dr. Kamal Pandey',
     'Agentic AI',
     'Agentic enterprise',
+    'Western Digital',
     'Rivian',
     'IEEE Senior Member',
     'IET Member',

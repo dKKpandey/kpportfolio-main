@@ -32,7 +32,7 @@ export default function OpenGraphImage() {
               fontWeight: 600,
             }}
           >
-            Sr. Staff Applied AI Engineer · Enterprise Applied AI · Rivian
+            Senior Manager, Applied AI Engineering (Enterprise) · Western Digital
           </div>
           <div
             style={{

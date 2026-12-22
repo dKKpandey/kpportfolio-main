@@ -5,6 +5,11 @@ import { ABOUT_P1, ABOUT_P2, SITE } from './data'
 const TIMELINE_ROWS = [
   {
     period: 'Current',
+    title: 'Senior Manager, Applied AI Engineering (Enterprise)',
+    org: 'Western Digital Corporation',
+  },
+  {
+    period: 'Feb 2021 – Sep 2026',
     title: 'Sr. Staff Applied AI Engineer — Enterprise Applied AI',
     org: 'Rivian Automotive Inc.',
   },

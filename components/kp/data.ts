@@ -15,7 +15,7 @@ export const SITE = {
   heroSubheadline:
     'I lead Applied AI engineering end to end—directing the architecture, development, and production deployment of enterprise-grade AI systems. My work on global business and productivity applications transforms complex operations, improves workforce efficiency, and advances physical-asset and endpoint engineering through Applied AI.',
   position:
-    'Sr. Staff Applied AI Engineer — Enterprise Applied AI @ Rivian Automotive Inc. · Orange County / Los Angeles, CA',
+    'Senior Manager, Applied AI Engineering (Enterprise) @ Western Digital Corporation · Orange County / Los Angeles, CA',
   email: 'kamalkismca@gmail.com',
   /** Creator page — https://topmate.io/kamalpandey/ */
   topmate: 'https://topmate.io/kamalpandey/',
@@ -56,8 +56,8 @@ export function createPageMetadata(path: string, title: string, description: str
 export const HERO_IDENTITY = {
   displayName: 'Dr. Kamal Pandey',
   degrees: 'PhD in Information Systems (in progress), Doctor of Business Administration (DBA) in Computer Science, MCA, BCA',
-  roleTitle: 'Sr. Staff Applied AI Engineer — Enterprise Applied AI',
-  employer: 'Rivian Automotive Inc.',
+  roleTitle: 'Senior Manager, Applied AI Engineering (Enterprise)',
+  employer: 'Western Digital Corporation',
   location: 'Orange County / Los Angeles, CA',
   memberships: ['Senior Member IEEE', 'Member IET', 'Member AAAI'] as const,
   /** Full list — Recognition page + schema. */

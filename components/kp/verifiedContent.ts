@@ -459,7 +459,20 @@ export type CareerRole = {
 
 export const CAREER_ROLES: readonly CareerRole[] = [
   {
-    period: 'February 2021 – Present',
+    period: 'September 2026 – Present',
+    org: 'Western Digital Corporation',
+    location: 'Orange County / Los Angeles, CA',
+    roles: [
+      { title: 'Senior Manager, Applied AI Engineering (Enterprise)', dates: '' },
+    ],
+    bullets: [
+      'Leads the Applied AI Engineering (Enterprise) function — architecture, delivery, and governance for enterprise-scale AI systems.',
+    ],
+    tags: ['Applied AI', 'Enterprise AI', 'Leadership'],
+    icon: 'briefcase',
+  },
+  {
+    period: 'February 2021 – September 2026',
     org: 'Rivian Automotive Inc.',
     location: 'Orange County / Los Angeles, CA',
     roles: [

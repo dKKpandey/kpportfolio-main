@@ -3,6 +3,7 @@
  * Keep this list defensible — do not add brand names without a clear engagement.
  */
 export const TRUSTED_ORGS = [
+  'Western Digital',
   'Rivian',
   'Samsung SDS',
   'Goodyear',

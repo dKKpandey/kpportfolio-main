@@ -136,8 +136,8 @@ export default function RecognitionPage() {
         <section id="impact-at-scale" className="scroll-mt-24 pt-16 md:pt-20">
           <PillarHeading n="02" eyebrow="Impact at scale" title="Research translated into industrial reality." />
           <p className="-mt-4 mb-8 max-w-2xl text-sm leading-relaxed text-kp-muted dark:text-kp-muted md:text-base">
-            As Sr. Staff Applied AI Engineer for Enterprise Applied AI at
-            Rivian, translating research and architecture into measurable enterprise outcomes.
+            As Senior Manager, Applied AI Engineering (Enterprise) at
+            Western Digital, translating research and architecture into measurable enterprise outcomes.
           </p>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
             {HEADLINE_IMPACT_STATS.map((s) => (
