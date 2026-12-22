@@ -22,16 +22,19 @@ const TIMELINE_ROWS = [
     period: '2020–2021',
     title: 'Solutions Consulting Architect',
     org: 'Samsung SDS America & Krish Service Group',
+    highlight: '50+ AI apps shipped globally · $800K+ platform savings',
   },
   {
     period: '2015–2019',
     title: 'Sr. Architect — Digital Workplace, M365, Future of Work',
     org: 'The Goodyear Tire & Rubber Company',
+    highlight: '$600K+ annual savings · 65,000+ associates modernized',
   },
   {
     period: '2008–2015',
-    title: 'Progressive Engineering & Architecture Roles',
+    title: 'Enterprise Content, Collaboration & Migration Engineering',
     org: 'IBM · HCL Technologies · Singtel Optus · LTI',
+    highlight: '50,000+ sites migrated · 3 performance & innovation awards',
   },
 ] as const
 
@@ -56,6 +59,9 @@ export default function KpAbout() {
                 <p className="font-mono text-xs font-semibold uppercase tracking-[0.12em] text-kp-accent">{row.period}</p>
                 <h3 className="mt-2 text-base font-semibold leading-snug text-kp-ink dark:text-dark-text">{row.title}</h3>
                 <p className="mt-1 text-sm leading-relaxed text-kp-muted dark:text-kp-muted">{row.org}</p>
+                {'highlight' in row ? (
+                  <p className="mt-2 font-mono text-[0.7rem] font-medium tracking-wide text-kp-accent/80">{row.highlight}</p>
+                ) : null}
               </li>
             ))}
           </ol>
